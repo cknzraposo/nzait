@@ -132,13 +132,13 @@ Initial working responsibilities are expected to include:
 
 | Area | Working owner |
 |---|---|
-| Directory entries and spreadsheet | Caelan Huntress |
-| Tags and taxonomy | Ceedee Doyle |
-| GitHub hosting and automation | Chandima Kulathilake |
-| Quality assurance and testing | Ceedee Doyle |
-| Pilot user review | Melissa Jenner |
-| Website access and WordPress page | Ren Saguil |
-| AI Forum main-site coordination and embed | Karrina Mountfort |
+| Directory entries and spreadsheet | Directory owner |
+| Tags and taxonomy | Taxonomy and QA owner |
+| GitHub hosting and automation | Technical owner |
+| Quality assurance and testing | Taxonomy and QA owner |
+| Pilot user review | Pilot user reviewer |
+| Website access and WordPress page | Website owner |
+| AI Forum main-site coordination and embed | AI Forum main-site coordinator |
 
 These assignments must be confirmed during implementation and represented through repository ownership rules where appropriate.
 
@@ -181,9 +181,7 @@ The implementation must determine whether this is only a tracker or whether any 
 
 ### 7.3 Directory prototype
 
-[NZ AI Trainers prototype](https://nz-ai-trainers.caelanhuntress.chatgpt.site/)
-
-[Directory section](https://nz-ai-trainers.caelanhuntress.chatgpt.site/#directory)
+NZ AI Trainers prototype site, including its `#directory` section, hosted by the directory owner. Request the current URL from the directory owner; it is not recorded here.
 
 Expected purpose:
 
@@ -350,7 +348,7 @@ sources:
     structured_output: data/trainers.json
     refresh: scheduled
     privacy: field-filtered
-    owner: Caelan Huntress
+    owner: directory-owner
 ```
 
 ### FR-02: Google Drive retrieval
@@ -1026,9 +1024,9 @@ Before enabling automated ingestion, the implementation must establish:
 - how correction and removal requests are handled;
 - retention expectations for withdrawn records.
 
-Until these decisions are confirmed:
+Until these decisions are confirmed (the repository is public):
 
-- use a private repository;
+- keep real directory records and generated outputs out of the repository;
 - ingest only approved non-sensitive test data;
 - avoid copying raw source files into GitHub;
 - treat all non-explicitly-public fields as non-public.
@@ -1261,13 +1259,13 @@ Google Docs and broader Drive ingestion can follow immediately after the Sheet-b
 
 | Decision | Why it matters | Required owner |
 |---|---|---|
-| Public or private GitHub repository | Determines acceptable source content and security posture | Working group / AI Forum |
-| Directory Sheet tab/range and read-only access | Spreadsheet URL is confirmed; ingestion scope and access are required for the MVP | Caelan Huntress / technical owner |
-| Associated Google Form | Required to map submission intake | Caelan Huntress |
+| Public or private GitHub repository | Decided: public at `cknzraposo/nzait`, contributions via reviewed pull requests | Working group / AI Forum |
+| Directory Sheet tab/range and read-only access | Spreadsheet URL is confirmed; ingestion scope and access are required for the MVP | Directory owner / technical owner |
+| Associated Google Form | Required to map submission intake | Directory owner |
 | Canonical entity model | Determines schemas and output structure | Working group |
 | Public field allowlist | Required for privacy | Content and governance owners |
 | Stable identifier strategy | Required for reliable refresh and diffing | Directory and technical owners |
-| Approved taxonomy source | Required for validation | Ceedee Doyle / working group |
+| Approved taxonomy source | Required for validation | Taxonomy and QA owner / working group |
 | Approved quality rubric source | Required for quality representation | Quality owner / working group |
 | Publication approval owner | Required before website automation | AI Forum / working group |
 | Google authentication model | Required for secure automation | Technical owner |
@@ -1318,7 +1316,7 @@ The product is done for its initial release when the working group can answer ye
 
 ## 26. Initial next actions
 
-1. Confirm the GitHub owner and visibility for `nzait`.
+1. GitHub owner and visibility decided: public repository `cknzraposo/nzait`.
 2. Confirm the authoritative directory Sheet's tab/range and verify read-only access for the refresh identity.
 3. Obtain the Google Form URL and confirm how submissions reach the Sheet.
 4. Confirm the public field allowlist and private fields.
