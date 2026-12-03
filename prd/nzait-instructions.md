@@ -71,7 +71,7 @@ Primary working-group material:
 
 https://drive.google.com/drive/folders/1Q6GcEtQrpt2vz-M_Rxn2c5rs4fcGZnM0?usp=drive_link
 
-This folder was supplied by Caelan Huntress as the location containing the directory material assembled so far.
+This folder was supplied by the directory owner as the location containing the directory material assembled so far.
 
 **Audit requirement**
 
@@ -102,7 +102,7 @@ Project coordination / launch tracker:
 
 https://docs.google.com/spreadsheets/d/1C0DWdC7pzlNCWhfVXTDgpUSed3QvDEFRLtJbQmtz8KQ/edit?gid=0#gid=0
 
-Caelan Huntress said that the prototype URL has been added here and proposed that assets and links continue to be added to this spreadsheet.
+The directory owner said that the prototype URL has been added here and proposed that assets and links continue to be added to this spreadsheet.
 
 **Audit requirement**
 
@@ -132,7 +132,7 @@ An earlier directory-specific URL was also circulated:
 
 https://nz-ai-trainers.caelanhuntress.chatgpt.site/#directory
 
-Caelan Huntress described the current prototype as updating daily from a Google Sheet. The group had previously been asked to review the draft prototype.
+The directory owner described the current prototype as updating daily from a Google Sheet. The group had previously been asked to review the draft prototype.
 
 **Audit requirement**
 
@@ -163,7 +163,7 @@ Flag any published field for which the authoritative source cannot be identified
 
 ## 4. Operational data flow to investigate
 
-Caelan Huntress stated that:
+The directory owner stated that:
 
 - directory members are compiled in Google Sheets;
 - submissions can originate through a Google Form;
@@ -200,15 +200,15 @@ Meeting notes assigned the following working responsibilities:
 
 | Area | Working owner |
 |---|---|
-| Directory entries and spreadsheet | Caelan Huntress |
-| Tags / taxonomy | Ceedee Doyle |
-| GitHub hosting and automation | Chandima Kulathilake |
-| QA / testing | Ceedee Doyle |
-| Pilot user review | Melissa Jenner |
-| Website access / WordPress page | Ren Saguil |
-| AI Forum main-site coordination / embed | Karrina Mountfort |
+| Directory entries and spreadsheet | Directory owner |
+| Tags / taxonomy | Taxonomy and QA owner |
+| GitHub hosting and automation | Technical owner |
+| QA / testing | Taxonomy and QA owner |
+| Pilot user review | Pilot user reviewer |
+| Website access / WordPress page | Website owner |
+| AI Forum main-site coordination / embed | AI Forum main-site coordinator |
 
-The meeting notes also state that a six-gate quality rubric had already been drafted, while Chandima Kulathilake was expected to create the GitHub repository and automation approach.
+The meeting notes also state that a six-gate quality rubric had already been drafted, while the technical owner was expected to create the GitHub repository and automation approach.
 
 Treat these as current working assignments, not immutable governance.
 
@@ -262,7 +262,7 @@ Identify the actual schema rather than assuming these fields exist.
 
 ### B. Taxonomy and filters
 
-Earlier work included draft filters in the Workforce Workstream Google Drive. Caelan Huntress had reviewed the filters and added a 1 to 2 hour delivery option.
+Earlier work included draft filters in the Workforce Workstream Google Drive. The directory owner had reviewed the filters and added a 1 to 2 hour delivery option.
 
 Find the current version.
 
@@ -544,7 +544,7 @@ over:
 
 ## 13. Automation audit
 
-Chandima Kulathilake has stated the desired direction is a durable and flexible setup that can periodically update from source documents and artefacts.
+The technical owner has stated the desired direction is a durable and flexible setup that can periodically update from source documents and artefacts.
 
 Identify realistic automation points such as:
 
@@ -675,7 +675,7 @@ Items where evidence is sufficient.
 
 Items where business/governance choice is needed.
 
-### Information required from Caelan Huntress
+### Information required from the directory owner
 
 Especially inaccessible or missing source locations.
 
