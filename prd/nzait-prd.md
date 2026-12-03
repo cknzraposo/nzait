@@ -181,9 +181,7 @@ The implementation must determine whether this is only a tracker or whether any 
 
 ### 7.3 Directory prototype
 
-[NZ AI Trainers prototype](https://nz-ai-trainers.caelanhuntress.chatgpt.site/)
-
-[Directory section](https://nz-ai-trainers.caelanhuntress.chatgpt.site/#directory)
+NZ AI Trainers prototype site, including its `#directory` section, hosted by the directory owner. Request the current URL from the directory owner; it is not recorded here.
 
 Expected purpose:
 

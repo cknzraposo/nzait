@@ -124,13 +124,9 @@ Extract every linked source relevant to the directory and add it to the source i
 
 ### 3.3 Current prototype directory
 
-Prototype:
+Prototype: the NZ AI Trainers prototype site hosted by the directory owner. Request the current URL from the directory owner; it is not recorded here.
 
-https://nz-ai-trainers.caelanhuntress.chatgpt.site/
-
-An earlier directory-specific URL was also circulated:
-
-https://nz-ai-trainers.caelanhuntress.chatgpt.site/#directory
+An earlier directory-specific URL (the prototype's `#directory` section) was also circulated.
 
 The directory owner described the current prototype as updating daily from a Google Sheet. The group had previously been asked to review the draft prototype.
 
