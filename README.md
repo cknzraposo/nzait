@@ -13,6 +13,7 @@ The pipeline and publishing integration are planned, not yet implemented.
 - [Product requirements](prd/nzait-prd.md)
 - [Implementation plan](prd/nzait-plan.md)
 - [Source audit instructions](prd/nzait-instructions.md)
+- [Sheets source review and Markdown conversion](docs/sheets-to-markdown.md)
 - [Contributing](CONTRIBUTING.md)
 - [MIT license](LICENSE)
 
