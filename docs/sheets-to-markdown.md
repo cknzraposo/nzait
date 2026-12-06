@@ -72,6 +72,8 @@ inclusion without appearing in Markdown. An `approved-public` fixture with ID
 id: fixture-001
 ---
 
+<!-- Generated file: direct edits may be overwritten during refreshes. -->
+
 # Sample trainer listing
 
 Offers workshops on writing and reviewing prompts.
