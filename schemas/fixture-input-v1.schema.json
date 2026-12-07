@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic fixture input, version 1",
+  "type": "object",
+  "required": ["version", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "summary", "status"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^fixture-[a-z0-9]+(-[a-z0-9]+)*$",
+            "not": { "pattern": "[^a-z0-9-]" }
+          },
+          "title": { "type": "string", "minLength": 1 },
+          "summary": { "type": "string", "minLength": 1 },
+          "status": {
+            "enum": ["approved-public", "draft", "withdrawn"]
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "fixture-001",
+      "title": "Example AI workshop",
+      "summary": "A synthetic example of an introductory AI workshop.",
+      "status": "approved-public",
+      "reviewer_note": "Synthetic private fixture: never render this field."
+    },
+    {
+      "id": "fixture-002",
+      "title": "Example draft",
+      "summary": "A synthetic draft that must not be rendered.",
+      "status": "draft"
+    }
+  ]
+}

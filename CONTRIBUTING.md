@@ -30,9 +30,9 @@ to a PR, issue, or commit is public and remains in history.
    review where available. Address findings and request another review after
    material changes. A maintainer makes the final merge decision.
 
-There is currently no application, package manifest, test runner, automated
-check, or refresh pipeline. Do not claim build or test results that cannot be
-run. Add or document relevant checks as the implementation develops.
+The fixture-only dry run and its tests are documented in [README.md](README.md).
+There is no live-source refresh, publishing integration, or CI yet. Report
+only checks actually run.
 
 ## Contributing with coding agents
 

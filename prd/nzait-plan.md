@@ -1,8 +1,8 @@
 # `nzait` implementation plan
 
-**Status:** Repository name and [authoritative directory Google Sheet](https://docs.google.com/spreadsheets/d/1QZfo0ujm5S8PItojCdVCEKV6-pgqtcj5MrKdVffsmtI/edit?usp=sharing) confirmed. The repository is hosted publicly at `cknzraposo/nzait`, with contributions accepted through reviewed pull requests. The Sheet tab/range, read-only automation access and publication rules still need confirmation.
+**Status:** Repository name and [authoritative directory Google Sheet](https://docs.google.com/spreadsheets/d/1QZfo0ujm5S8PItojCdVCEKV6-pgqtcj5MrKdVffsmtI/edit?usp=sharing) confirmed. The repository is hosted publicly at `cknzraposo/nzait`, with contributions accepted through reviewed pull requests. Project owners are the repository owner and Caelan. The Sheet tab/range, read-only automation access and publication rules still need confirmation.
 
-**Supporting documents:** [Product requirements](./nzait-prd.md) and [source audit instructions](./nzait-instructions.md).
+**Supporting documents:** [Product requirements](./nzait-prd.md) and [source audit instructions](./nzait-prd-instructions.md).
 
 ## Goal and scope
 
@@ -13,7 +13,7 @@ Make `nzait` the version-controlled home for approved Markdown, structured direc
 | Phase | Work | Exit criteria |
 |---|---|---|
 | 1. Confirm sources and owners | Host the repository publicly at `cknzraposo/nzait` (done). Confirm the authoritative Sheet's tab/range, read-only automation access and intake Form. Audit the working Drive and Directory Launch spreadsheet for links, duplicate copies, and authority. Treat the Launch spreadsheet as a tracker unless the audit establishes otherwise. Confirm the listing model, stable upstream IDs, publication statuses, consent and allowed fields. | The directory source, scope, access, owners and field rules are documented. Unknown or unapproved sources stay disabled. |
-| 2. Build the fixture-based foundation | `main` protection and `CODEOWNERS` are in place; add required checks once real checks exist, plus `config/sources.yml`, versioned schemas, synthetic fixtures, and a local dry-run command. This work can start while source discovery is underway. | A fixture run produces and validates deterministic output without Google credentials. |
+| 2. Build the fixture-based foundation | `main` protection and `CODEOWNERS` are in place. A fixture-only dry run, example schemas and tests are available; add required checks once CI exists and extend the source registry after decisions are approved. This work can continue while source discovery is underway. | A fixture run produces and validates deterministic output without Google credentials. |
 | 3. Pilot the Sheets refresh | Configure read-only access to the approved spreadsheet. Map eligible rows to canonical records using stable IDs; generate one Markdown file per listing, consolidated JSON and a provenance manifest. Add manual and source-specific dry runs and automated PRs. Enable daily refresh only after the pilot passes. | A changed approved field produces the expected Markdown and JSON diff in a reviewed PR. An unchanged run produces no diff, and a failed fetch leaves approved content untouched. |
 | 4. Add Docs and Drive | Onboard one approved Doc by file ID. Convert its headings, lists, links and tables to Markdown; report unsupported elements. Keep mixed-folder discovery manual and separate from ingestion. Add more file types or assets only once their handling and publication rules are agreed. | The first Doc can be refreshed reproducibly with provenance; unregistered files and drafts stay out. |
 | 5. Prepare website handoff | Agree the JSON and asset contract with the AI Forum website team, test it in staging, and document refresh, recovery and withdrawal procedures. | The website can consume merged, approved outputs without Google credentials. Public deployment remains a separate decision. |
@@ -28,7 +28,7 @@ Make `nzait` the version-controlled home for approved Markdown, structured direc
 
 ## Immediate actions
 
-- **Technical owner:** Repository hosted publicly at `cknzraposo/nzait` with `main` protected; begin the fixture-based scaffold.
-- **Directory owner:** Confirm the authoritative Sheet's tab/range, provide the Form URL, explain how the Form and prototype use the Sheet, and nominate one approved Doc for the next pilot.
-- **Working group and content owners:** Confirm the listing model, stable IDs, public field allowlist, and who can approve publication and withdrawals. Confirm the authoritative taxonomy with the taxonomy and QA owner before enforcing it.
+- **Project owners (repository owner and Caelan):** Confirm the operational split between technical and directory ownership, then confirm the authoritative Sheet's tab/range, read-only access, intake Form, listing model, stable IDs, public field allowlist, and who can approve publication and withdrawals.
+- **Directory/content owner:** Explain how the Form and prototype use the Sheet, nominate one approved Doc for a later pilot, and confirm the authoritative taxonomy with its owner before enforcement.
+- **Technical owner:** Continue the synthetic fixture foundation. Do not enable live sources until the project owners approve source access and publication rules.
 - **First demonstration:** Run the fixture dry run, change one approved field in the pilot Sheet and inspect its generated PR, rerun unchanged, then simulate a source failure and confirm the last approved output remains intact.

@@ -315,7 +315,7 @@ sources:
     type: google_drive_folder
     url: https://drive.google.com/drive/folders/1Q6GcEtQrpt2vz-M_Rxn2c5rs4fcGZnM0?usp=drive_link
     authority: mixed
-    enabled: true
+    enabled: false
     ingestion_mode: allowlist
     transformation: google-docs-to-markdown
     output: content/source-docs
@@ -328,7 +328,7 @@ sources:
     type: google_sheet
     url: https://docs.google.com/spreadsheets/d/1C0DWdC7pzlNCWhfVXTDgpUSed3QvDEFRLtJbQmtz8KQ/edit?gid=0#gid=0
     authority: coordination
-    enabled: true
+    enabled: false
     transformation: launch-tracker-report
     output: reports/launch
     refresh: scheduled
@@ -458,14 +458,8 @@ locations:
   - nationwide
 source:
   type: google_sheet
-  source_id: directory-records
-  document_id: "example-sheet-id"
-  tab: Trainers
-  record_id: "TR-001"
-  source_modified_at: "2026-11-19T02:00:00Z"
 generated:
   pipeline_version: "1.0.0"
-  generated_at: "2026-11-19T03:00:00Z"
 ---
 ```
 
@@ -486,19 +480,18 @@ The structured output must be generated from the same canonical model as Markdow
 
 ### FR-08: Provenance and manifests
 
-The system must produce a manifest containing:
+The system must produce a public manifest containing only approved public
+provenance and stable metadata:
 
 - generated file path;
 - canonical record ID;
-- upstream source ID;
-- upstream document or spreadsheet ID;
-- tab/range/record ID where applicable;
-- source modification time;
-- source checksum or revision;
 - transformation version;
 - generated checksum;
-- generated timestamp;
 - validation status.
+
+Keep private upstream document, tab, range and record identifiers and detailed
+retrieval provenance in an approved private location. Record run timestamps in
+run reports rather than changing the manifest on every unchanged refresh.
 
 Recommended location:
 
@@ -596,11 +589,9 @@ At minimum:
 
 The pipeline must not automatically delete generated content merely because an upstream item is temporarily inaccessible.
 
-Deletion requires one of:
-
-- explicit upstream publication status indicating withdrawal;
-- confirmed source deletion plus configured deletion policy;
-- human approval in a pull request.
+Explicit withdrawals must be reviewed in a pull request before removal. A
+missing row, confirmed source deletion or inaccessible file is not by itself
+authorisation to remove approved content; escalate it to the content owner.
 
 A configurable mass-deletion threshold must block suspicious runs.
 
@@ -721,7 +712,8 @@ The repository must include:
 - Private information must be excluded before repository write operations.
 - Logs must be sanitised.
 - Public-repository suitability must be confirmed before enabling ingestion.
-- If privacy cannot be confidently enforced, the repository must remain private until reviewed.
+- If privacy cannot be confidently enforced, do not enable real-source ingestion
+  into the public repository.
 
 ### NFR-03: Reliability
 

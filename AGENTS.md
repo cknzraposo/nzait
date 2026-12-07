@@ -2,12 +2,12 @@
 
 ## Repository context
 
-This repository currently contains documentation only. The content pipeline,
-application, schemas, fixtures, and CI are planned, not implemented. Start with
-[README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), the
+This repository contains planning documents and a fixture-only local dry run.
+Live-source ingestion, publishing integration, and CI are not implemented.
+Start with [README.md](README.md), [CONTRIBUTING.md](CONTRIBUTING.md), the
 [implementation plan](prd/nzait-plan.md), and the
 [requirements](prd/nzait-prd.md). The
-[source audit instructions](prd/nzait-instructions.md) describe an audit task,
+[source audit instructions](prd/nzait-prd-instructions.md) describe an audit task,
 not a blanket instruction to access external sources for every contribution.
 
 ## Contribution rules
@@ -28,9 +28,9 @@ not a blanket instruction to access external sources for every contribution.
   Missing rows are not authorised withdrawals.
 - Reuse existing patterns and tooling. Update directly related docs and add
   focused tests when executable behaviour is introduced.
-- There are no build, test, or lint commands yet. For documentation, check
-  relative links, consistency, and `git diff --check`. Report checks actually
-  performed and any limitations; never invent successful validation.
+- Run the fixture tests documented in `README.md` for relevant changes. For
+  documentation, check relative links, consistency, and `git diff --check`.
+  Report checks actually performed and any limitations.
 - Do not install integrations, change repository access or visibility, approve
   your own work, merge, or publish without explicit maintainer authorisation.
 
